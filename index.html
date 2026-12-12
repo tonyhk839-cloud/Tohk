@@ -1,78 +1,95 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="rw">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Tohk - Love Chat 💖</title>
+<title>Tohk 💖</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:-apple-system,BlinkMacSystemFont,sans-serif}
-body{background:linear-gradient(180deg,#ff9ecf,#c084fc 45%,#60a5fa 75%,#34d399);min-height:100vh;display:flex;justify-content:center;align-items:center;padding:12px}
-.phone{width:100%;max-width:430px;height:880px;max-height:96vh;background:rgba(255,255,255,.15);backdrop-filter:blur(20px);border-radius:45px;overflow:hidden;display:flex;flex-direction:column;position:relative;box-shadow:0 30px 80px rgba(0,0,0,.3)}
-.screen{flex:1;display:none;flex-direction:column;overflow-y:auto;padding:20px}.screen.show{display:flex}
-.lang-top{display:flex;justify-content:space-between;align-items:center;padding:6px 2px 14px}.lang-top button{background:white;border:none;padding:8px 14px;border-radius:20px;font-weight:600;cursor:pointer}
-.lang-card,.welcome-card,.form-card{background:white;border-radius:30px;padding:24px 20px;margin:auto 0;text-align:center;box-shadow:0 20px 50px rgba(0,0,0,.15)}
-.form-card{text-align:left}.lang-card h2,.form-card h2{font-size:24px;text-align:center}.lang-card p,.form-card p{color:#888;font-size:13px;text-align:center;margin:8px 0 16px}
-.lang-search{width:100%;padding:13px 16px;border:2px solid #eee;border-radius:16px;font-size:15px;outline:none;margin-bottom:14px;background:#fafafa}
-.lang-list{display:flex;flex-direction:column;gap:8px;max-height:380px;overflow-y:auto}
-.lang-item{display:flex;align-items:center;gap:12px;padding:12px 14px;border:2px solid #eee;border-radius:16px;cursor:pointer;background:#fafafa}
-.lang-item.selected{border-color:#ff6b9d;background:#fff0f5}.lang-item .flag{font-size:28px}.lang-item .ln{flex:1;text-align:left}.lang-item .ln b{font-size:15px;display:block}.lang-item .ln span{font-size:12px;color:#888}.lang-item .check{width:24px;height:24px;border-radius:50%;background:#ff6b9d;color:white;display:none;align-items:center;justify-content:center}.lang-item.selected .check{display:flex}
-.badge{display:inline-block;background:linear-gradient(135deg,#ff6b9d,#a855f7);color:white;padding:7px 18px;border-radius:20px;font-size:13px;font-weight:700}
-.logo{width:110px;height:110px;border-radius:50%;margin:20px auto 14px;background:linear-gradient(135deg,#ffe4f0,#ffd6e8);display:flex;align-items:center;justify-content:center;font-size:55px;border:3px solid #ffc0da}
-.welcome-card h1{font-size:28px;font-family:Georgia,serif;font-weight:400}.welcome-card p{color:#666;font-size:14px;line-height:1.5;margin:10px 0 20px}
-.btn-main{width:100%;padding:16px;border:none;border-radius:30px;font-size:17px;font-weight:700;color:white;background:linear-gradient(135deg,#ff6b9d,#ff8fab);cursor:pointer;box-shadow:0 10px 25px rgba(255,107,157,.4)}
-.small{font-size:11px;color:#999;margin-top:14px}
-.field{margin-bottom:14px}.field label{display:block;font-size:13px;font-weight:700;color:#333;margin-bottom:6px}.field input,.field select{width:100%;padding:15px 16px;border:2px solid #eee;border-radius:16px;font-size:16px;outline:none;background:#fafafa}.field input:focus{border-color:#ff6b9d;background:white}
-.row3{display:flex;gap:8px}.row3 select{flex:1}
-.age-box{background:#fff0f5;border-radius:14px;padding:12px;text-align:center;font-size:14px;color:#d63384;font-weight:700;margin-bottom:14px;display:none}
-.btn-back{background:none;border:none;color:#999;margin-top:10px;cursor:pointer;font-size:14px;width:100%}
-.chat-header{background:#202c33;color:white;padding:12px 14px;display:flex;align-items:center;gap:12px}.chat-header .av{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#ff6b9d,#ff8fab);display:flex;align-items:center;justify-content:center;font-size:22px}
-.profile-chip{background:white;border-radius:20px;padding:10px 14px;margin:10px 14px 0;display:flex;align-items:center;gap:10px;font-size:13px}
-.profile-chip .av2{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,#ff6b9d,#a855f7);color:white;display:flex;align-items:center;justify-content:center;font-weight:700}
-.chat{flex:1;padding:14px 12px;overflow-y:auto;display:flex;flex-direction:column;gap:8px;background:#0b141a}
-.msg{max-width:80%;padding:9px 12px;font-size:15px;border-radius:12px}.me{align-self:flex-end;background:#005c4b;color:white;border-radius:12px 12px 2px 12px}.other{align-self:flex-start;background:#202c33;color:white;border-radius:12px 12px 12px 2px}.time{font-size:10px;opacity:.6;display:block;text-align:right}
-.input-area{padding:10px;display:flex;gap:8px;background:#202c33;align-items:center}.input-area input{flex:1;padding:12px 16px;border:none;border-radius:25px;background:#2a3942;color:white;outline:none}.send{width:42px;height:42px;border:none;border-radius:50%;background:#00a884;color:white;font-size:18px;cursor:pointer}
-.toast{position:absolute;top:60px;left:50%;transform:translateX(-50%) translateY(-80px);background:rgba(0,0,0,.85);color:white;padding:10px 16px;border-radius:20px;font-size:13px;z-index:30;transition:.4s}.toast.show{transform:translateX(-50%) translateY(0)}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#111;display:flex;justify-content:center;min-height:100vh}
+.phone{width:100%;max-width:420px;background:linear-gradient(180deg,#ff8ec4 0%,#e99cff 25%,#a5a5ff 50%,#7cc7ff 75%,#5ef2b8 100%);min-height:100vh;display:flex;flex-direction:column}
+.top{padding:12px;display:flex;gap:6px;flex-wrap:wrap}
+.pill{background:rgba(255,255,255,.9);padding:6px 12px;border-radius:20px;font-size:13px;font-weight:bold}
+.pill.green{background:#22c55e;color:white}
+.pill.pink{background:linear-gradient(90deg,#ff5e8a,#a855f7);color:white}
+.tabs{display:flex;gap:8px;padding:0 12px 12px}
+.tab{flex:1;background:white;padding:10px;border-radius:20px;text-align:center;font-weight:bold;font-size:14px}
+.tab.active{background:linear-gradient(90deg,#ff5e8a,#a855f7);color:white}
+.head{background:rgba(255,255,255,.35);padding:10px 12px;display:flex;align-items:center;gap:10px}
+.avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#ff5e8a,#facc15);display:flex;align-items:center;justify-content:center;font-size:24px;position:relative}
+.dot{width:12px;height:12px;background:#22c55e;border-radius:50%;position:absolute;bottom:0;right:0;border:2px solid white}
+.head b{font-size:16px}
+.head span{color:#16a34a;font-size:13px}
+.call{margin-left:auto;display:flex;gap:8px}
+.call span{width:38px;height:38px;background:rgba(255,255,255,.8);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px}
+.profile{background:white;margin:12px;border-radius:15px;padding:10px;display:flex;align-items:center;gap:10px}
+.profile .av{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#ff5e8a,#a855f7);color:white;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:bold}
+.check{margin-left:auto;color:white;background:#22c55e;width:22px;height:22px;border-radius:4px;display:flex;align-items:center;justify-content:center}
+.today{text-align:center;margin:5px}
+.today span{background:rgba(0,0,0,.25);color:white;padding:4px 12px;border-radius:15px;font-size:13px}
+.chat{flex:1;padding:0 12px;display:flex;flex-direction:column;gap:10px;overflow-y:auto;padding-bottom:10px}
+.msg{background:white;padding:10px 12px;border-radius:15px;max-width:85%;font-size:15px;align-self:flex-start;box-shadow:0 2px 8px rgba(0,0,0,.1)}
+.msg small{display:block;text-align:right;color:#999;font-size:11px;margin-top:4px}
+.msg.me{background:linear-gradient(135deg,#ff5e8a,#a855f7);color:white;align-self:flex-end}
+.msg.me small{color:rgba(255,255,255,.8)}
+.bottom{background:rgba(255,255,255,.4);padding:10px;display:flex;gap:8px;align-items:center}
+.bottom .icons{display:flex;gap:12px;font-size:22px}
+.input{flex:1;background:white;border-radius:20px;padding:10px 14px}
+.input input{border:none;outline:none;width:100%;font-size:15px}
+.send{width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,#ff5e8a,#a855f7);color:white;display:flex;align-items:center;justify-content:center;font-size:22px;border:none;cursor:pointer}
 </style>
 </head>
 <body>
 <div class="phone">
-<div class="screen show" id="screenLang">
-<div class="lang-top"><span style="font-weight:700">🌍 Tohk</span><button onclick="showScreen('screenWelcome')">Skip →</button></div>
-<div class="lang-card"><h2 id="langTitle">Hitamo Ururimi</h2><p>Choose your language • Choisissez votre langue</p><input class="lang-search" id="langSearch" placeholder="🔍 Shaka ururimi..." oninput="filterLang()"><div class="lang-list" id="langList"></div><button class="btn-main" style="margin-top:14px" onclick="confirmLang()" id="langBtn">💖 Komeza →</button></div>
+<div class="top">
+<span class="pill">💖 TOHK</span><span class="pill">💖 24</span><span class="pill">🤍</span><span class="pill">🖼️</span><span class="pill">🎨</span><span class="pill">🌙</span>
 </div>
-<div class="screen" id="screenWelcome"><div class="welcome-card"><span class="badge">💖 TOHK 🌍</span><div class="logo">💞</div><h1 id="wTitle">Welcome to Tohk</h1><p id="wDesc">Love Chat for Everyone.<br>✅ Nta Gmail • Nta Google • Nta Password<br>Andika amazina yawe gusa, winjire!</p><button class="btn-main" onclick="showScreen('screenProfile')" id="wBtn">💖 Tangira → Injira</button><button onclick="showScreen('screenLang')" style="background:none;border:none;color:#ff6b9d;margin-top:12px;cursor:pointer;font-weight:600" id="wChangeLang">🌍 Hindura Ururimi</button><p class="small">✅ 100% Ubuntu • ✅ Byoroshye cane</p></div></div>
-<div class="screen" id="screenProfile"><div class="form-card"><h2 id="pTitle">👋 Murakaze muri Tohk!</h2><p id="pSub">Andika amazina yawe n'imyaka yawe gusa</p><div class="field"><label id="lFirst">👤 Izina ryawe *</label><input id="firstName" placeholder="ex: Tony"></div><div class="field"><label id="lLast">👤 Izina ry'umuryango *</label><input id="lastName" placeholder="ex: Hkm"></div><div class="field"><label id="lBirth">🎂 Itariki y'amavuko *</label><div class="row3"><select id="birthDay"><option value="">Umunsi</option></select><select id="birthMonth"><option value="">Ukwezi</option></select><select id="birthYear"><option value="">Umwaka</option></select></div></div><div class="age-box" id="ageBox"></div><div class="field"><label id="lGender">👫 Igitsina</label><select id="gender"><option id="gMale">Gabo</option><option id="gFemale">Gore</option></select></div><button class="btn-main" onclick="saveProfile()" id="pBtn">💖 Injira muri Tohk →</button><button class="btn-back" onclick="showScreen('screenWelcome')" id="pBack">← Subira</button></div></div>
-<div class="screen" id="screenChat" style="padding:0"><div class="chat-header"><div class="av">💖</div><div><h2 style="font-size:17px">Tohk 💕</h2><p style="font-size:12px;color:#25d366">● Online</p></div><div style="margin-left:auto;font-size:20px"><span onclick="showScreen('screenLang')" style="cursor:pointer">🌍</span> 📞 📹</div></div><div class="profile-chip"><div class="av2" id="chipAvatar">T</div><div><b id="chipName">Tony Hkm</b><br><span id="chipInfo" style="color:#888;font-size:12px">20 ans</span></div><span style="margin-left:auto" id="chipLang">🇧🇮 Kirundi</span></div><div class="chat" id="chat"><div class="msg other">Murakaze muri Tohk! 💖<span class="time">Now</span></div></div><div class="input-area"><span style="font-size:24px">😍</span><input id="input" placeholder="Message..." onkeypress="if(event.key==='Enter')send()"><span style="font-size:24px">🎤</span><button class="send" onclick="send()">➤</button></div></div>
-<div class="toast" id="toast">✅</div>
+<div class="top" style="padding-top:0">
+<span class="pill green">🎧 Sound: ON</span><span class="pill">🔔 Test Notif</span><span class="pill">✉️ Test Send</span>
 </div>
+<div class="tabs"><div class="tab active">💖 Love</div><div class="tab">👥 Group</div><div class="tab">🧑‍🤝‍🧑 Friends</div></div>
+
+<div class="head">
+<div class="avatar">💖<div class="dot"></div></div>
+<div><b>My Love 💖</b><br><span>● Active now</span></div>
+<div class="call"><span>📞</span><span>📹</span></div>
+</div>
+
+<div class="profile">
+<div class="av">T</div>
+<div><b>Tony Hk</b><br><small style="color:#666">24 ans • Né 03/04/2002 • Gabo</small></div>
+<div class="check">✓</div>
+</div>
+
+<div class="today"><span>Today</span></div>
+
+<div class="chat" id="chat">
+<div class="msg">Murakaze muri Tohk! 💖<small>10:01</small></div>
+<div class="msg">Uraho? Ndakumbuye cane 💖<small>📌 10:03</small></div>
+<div class="msg me">Ndagukunda cane! ❤️<small>10:05 ✓✓ ❤️</small></div>
+<div class="msg">Tohk ni app yacu nziza! ✨<small>📌 10:06</small></div>
+<div class="msg">Murakaze Tony Hk! 🎉 Ufise 24 ans. Tohk ni yawe! 💖<small>00:13</small></div>
+</div>
+
+<div class="bottom">
+<div class="icons"><span>+</span><span>😊</span><span>📷</span></div>
+<div class="input"><input id="txt" placeholder="Andika ubutumwa..."></div>
+<span style="font-size:22px">🎤</span>
+<button class="send" onclick="send()">➤</button>
+</div>
+</div>
+
 <script>
-const LANGS=[
-{code:'rn',flag:'🇧🇮',name:'Kirundi',native:'Ikirundi',t:{title:'Hitamo Ururimi',welcome:'Murakaze muri Tohk',desc:'Urukundo rwa bose.<br>✅ Nta Gmail • Nta Google<br>Andika amazina gusa!',start:'💖 Tangira → Injira',profile:'👋 Murakaze muri Tohk!',sub:'Andika amazina n\'imyaka gusa',first:'👤 Izina ryawe',last:'👤 Izina ry\'umuryango',birth:'🎂 Itariki y\'amavuko',day:'Umunsi',month:'Ukwezi',year:'Umwaka',gender:'👫 Igitsina',male:'Gabo',female:'Gore',enter:'💖 Injira muri Tohk →',back:'← Subira',change:'🌍 Hindura Ururimi',years:'imyaka',born:'Yavutse',msg:'Ubutumwa...'}},
-{code:'rw',flag:'🇷🇼',name:'Kinyarwanda',native:'Ikinyarwanda',t:{title:'Hitamo Ururimi',welcome:'Murakaza neza kuri Tohk',desc:'Urukundo rwa bose.<br>✅ Nta Gmail • Nta Google<br>Andika amazina gusa!',start:'💖 Tangira → Injira',profile:'👋 Murakaza neza kuri Tohk!',sub:'Andika amazina n\'imyaka gusa',first:'👤 Izina ryawe',last:'👤 Izina ry\'umuryango',birth:'🎂 Itariki y\'amavuko',day:'Umunsi',month:'Ukwezi',year:'Umwaka',gender:'👫 Igitsina',male:'Gabo',female:'Gore',enter:'💖 Injira muri Tohk →',back:'← Subira',change:'🌍 Hindura Ururimi',years:'imyaka',born:'Yavutse',msg:'Ubutumwa...'}},
-{code:'sw',flag:'🇹🇿',name:'Kiswahili',native:'Kiswahili',t:{title:'Chagua Lugha',welcome:'Karibu Tohk',desc:'Upendo kwa Wote.<br>✅ Hakuna Gmail • Hakuna Google<br>Andika majina tu!',start:'💖 Anza → Ingia',profile:'👋 Karibu Tohk!',sub:'Andika majina na miaka tu',first:'👤 Jina lako',last:'👤 Jina la familia',birth:'🎂 Tarehe ya kuzaliwa',day:'Siku',month:'Mwezi',year:'Mwaka',gender:'👫 Jinsia',male:'Mwanaume',female:'Mwanamke',enter:'💖 Ingia Tohk →',back:'← Rudi',change:'🌍 Badilisha Lugha',years:'miaka',born:'Alizaliwa',msg:'Ujumbe...'}},
-{code:'fr',flag:'🇫🇷',name:'Français',native:'Français',t:{title:'Choisissez la langue',welcome:'Bienvenue sur Tohk',desc:'L\'amour pour tous.<br>✅ Pas de Gmail • Pas de Google<br>Écrivez vos noms seulement!',start:'💖 Commencer → Entrer',profile:'👋 Bienvenue sur Tohk!',sub:'Écrivez vos noms et votre âge',first:'👤 Votre prénom',last:'👤 Nom de famille',birth:'🎂 Date de naissance',day:'Jour',month:'Mois',year:'Année',gender:'👫 Sexe',male:'Homme',female:'Femme',enter:'💖 Entrer dans Tohk →',back:'← Retour',change:'🌍 Changer de langue',years:'ans',born:'Né',msg:'Message...'}},
-{code:'en',flag:'🇺🇸',name:'English',native:'English',t:{title:'Choose Language',welcome:'Welcome to Tohk',desc:'Love for Everyone.<br>✅ No Gmail • No Google<br>Write your names only!',start:'💖 Start → Enter',profile:'👋 Welcome to Tohk!',sub:'Write your names and age only',first:'👤 Your first name',last:'👤 Family name',birth:'🎂 Date of birth',day:'Day',month:'Month',year:'Year',gender:'👫 Gender',male:'Male',female:'Female',enter:'💖 Enter Tohk →',back:'← Back',change:'🌍 Change Language',years:'years old',born:'Born',msg:'Message...'}},
-{code:'ln',flag:'🇨🇩',name:'Lingala',native:'Lingala',t:{title:'Pona Lokota',welcome:'Boyei malamu na Tohk',desc:'Bolingo ya banso.<br>✅ Gmail te • Google te<br>Koma bakombo na yo kaka!',start:'💖 Banda → Kota',profile:'👋 Boyei malamu na Tohk!',sub:'Koma bakombo na mibu na yo',first:'👤 Kombo na yo',last:'👤 Kombo ya libota',birth:'🎂 Mokolo ya kobotama',day:'Mokolo',month:'Sanza',year:'Mobu',gender:'👫 Moto',male:'Mobali',female:'Mwasi',enter:'💖 Kota na Tohk →',back:'← Zonga',change:'🌍 Bobongola Lokota',years:'mibu',born:'Abotami',msg:'Nsango...'}},
-{code:'pt',flag:'🇵🇹',name:'Português',native:'Português',t:{title:'Escolha o idioma',welcome:'Bem-vindo ao Tohk',desc:'Amor para todos.<br>✅ Sem Gmail • Sem Google<br>Escreva seus nomes!',start:'💖 Começar → Entrar',profile:'👋 Bem-vindo ao Tohk!',sub:'Escreva seus nomes e idade',first:'👤 Seu nome',last:'👤 Sobrenome',birth:'🎂 Data de nascimento',day:'Dia',month:'Mês',year:'Ano',gender:'👫 Gênero',male:'Homem',female:'Mulher',enter:'💖 Entrar no Tohk →',back:'← Voltar',change:'🌍 Mudar idioma',years:'anos',born:'Nasceu',msg:'Mensagem...'}},
-{code:'es',flag:'🇪🇸',name:'Español',native:'Español',t:{title:'Elige idioma',welcome:'Bienvenido a Tohk',desc:'Amor para todos.<br>✅ Sin Gmail • Sin Google<br>Escribe tus nombres!',start:'💖 Empezar → Entrar',profile:'👋 ¡Bienvenido a Tohk!',sub:'Escribe tus nombres y edad',first:'👤 Tu nombre',last:'👤 Apellido',birth:'🎂 Fecha de nacimiento',day:'Día',month:'Mes',year:'Año',gender:'👫 Género',male:'Hombre',female:'Mujer',enter:'💖 Entrar a Tohk →',back:'← Volver',change:'🌍 Cambiar idioma',years:'años',born:'Nacido',msg:'Mensaje...'}},
-];
-let selectedLang=LANGS[0];let currentT=selectedLang.t;
-function renderLangList(f=''){let list=LANGS.filter(l=>(l.name+l.native).toLowerCase().includes(f.toLowerCase()));document.getElementById('langList').innerHTML=list.map(l=>`<div class="lang-item ${selectedLang.code===l.code?'selected':''}" onclick="selectLang('${l.code}')"><span class="flag">${l.flag}</span><div class="ln"><b>${l.name}</b><span>${l.native}</span></div><div class="check">✓</div></div>`).join('');}
-function selectLang(c){selectedLang=LANGS.find(l=>l.code===c);renderLangList(document.getElementById('langSearch').value);}
-function filterLang(){renderLangList(document.getElementById('langSearch').value);}
-function applyLang(){currentT=selectedLang.t;document.getElementById('langTitle').textContent=currentT.title;document.getElementById('wTitle').textContent=currentT.welcome;document.getElementById('wDesc').innerHTML=currentT.desc;document.getElementById('wBtn').textContent=currentT.start;document.getElementById('wChangeLang').textContent=currentT.change;document.getElementById('pTitle').textContent=currentT.profile;document.getElementById('pSub').textContent=currentT.sub;document.getElementById('lFirst').textContent=currentT.first+' *';document.getElementById('lLast').textContent=currentT.last+' *';document.getElementById('lBirth').textContent=currentT.birth+' *';document.getElementById('lGender').textContent=currentT.gender;document.getElementById('gMale').textContent=currentT.male;document.getElementById('gFemale').textContent=currentT.female;document.getElementById('pBtn').textContent=currentT.enter;document.getElementById('pBack').textContent=currentT.back;document.getElementById('input').placeholder=currentT.msg;document.getElementById('langBtn').textContent=currentT.enter;let months={rn:['Janvier','Février','Mars','Avril','Mai','Juin','Juillet','Août','Septembre','Octobre','Novembre','Décembre'],en:['January','February','March','April','May','June','July','August','September','October','November','December'],fr:['Janvier','Février','Mars','Avril','Mai','Juin','Juillet','Août','Septembre','Octobre','Novembre','Décembre'],sw:['Januari','Februari','Machi','Aprili','Mei','Juni','Julai','Agosti','Septemba','Oktoba','Novemba','Desemba']};let mList=months[selectedLang.code]||months['en'];let mSel=document.getElementById('birthMonth');mSel.innerHTML='<option value="">'+currentT.month+'</option>'+mList.map((m,i)=>`<option value="${i+1}">${m}</option>`).join('');document.getElementById('chipLang').textContent=selectedLang.flag+' '+selectedLang.name;}
-function confirmLang(){applyLang();try{localStorage.setItem('tohk-lang',selectedLang.code);}catch(e){}showToast(selectedLang.flag+' '+selectedLang.name+' ✓');showScreen('screenWelcome');}
-renderLangList();
-try{let s=localStorage.getItem('tohk-lang');if(s){selectedLang=LANGS.find(l=>l.code===s)||LANGS[0];applyLang();}}catch(e){}
-let daySel=document.getElementById('birthDay');for(let d=1;d<=31;d++){let o=document.createElement('option');o.value=d;o.textContent=d;daySel.appendChild(o);}
-let yearSel=document.getElementById('birthYear');for(let y=2026;y>=1950;y--){let o=document.createElement('option');o.value=y;o.textContent=y;yearSel.appendChild(o);}
-function calcAge(){let y=document.getElementById('birthYear').value;if(!y)return;let age=2026-parseInt(y);let box=document.getElementById('ageBox');box.style.display='block';box.textContent='🎉 '+age+' '+currentT.years+' • '+currentT.welcome+'!';}
-document.getElementById('birthYear').addEventListener('change',calcAge);
-function showScreen(id){document.querySelectorAll('.screen').forEach(s=>s.classList.remove('show'));document.getElementById(id).classList.add('show');}
-function showToast(t){let e=document.getElementById('toast');e.textContent=t;e.classList.add('show');setTimeout(()=>e.classList.remove('show'),2500);}
-function saveProfile(){let first=document.getElementById('firstName').value.trim();let last=document.getElementById('lastName').value.trim();let day=document.getElementById('birthDay').value;let month=document.getElementById('birthMonth').value;let year=document.getElementById('birthYear').value;if(!first||!last||!day||!month||!year){showToast('❌ Andika amazina');return;}let age=2026-parseInt(year);if(age<13){showToast('❌ 13+');return;}let user={name:first+' '+last,first:first,last:last,day:day,month:month,year:year,age:age,lang:selectedLang.code};try{localStorage.setItem('tohk-user',JSON.stringify(user));}catch(e){}document.getElementById('chipAvatar').textContent=first.charAt(0).toUpperCase();document.getElementById('chipName').textContent=first+' '+last;document.getElementById('chipInfo').textContent=age+' '+currentT.years+' • '+currentT.born+' '+day+'/'+month+'/'+year;showToast('🎉 '+currentT.welcome+' '+first+'!');showScreen('screenChat');}
-function send(){let inp=document.getElementById('input');if(!inp.value.trim())return;let chat=document.getElementById('chat');let d=new Date();let time=d.getHours()+':'+String(d.getMinutes()).padStart(2,'0');let div=document.createElement('div');div.className='msg me';div.innerHTML=inp.value+'<span class="time">'+time+'</span>';chat.appendChild(div);inp.value='';chat.scrollTop=chat.scrollHeight;setTimeout(()=>{let div2=document.createElement('div');div2.className='msg other';div2.innerHTML='Ndagukunda! 💖<span class="time">'+time+'</span>';chat.appendChild(div2);chat.scrollTop=chat.scrollHeight;},1000);}
-try{let saved=JSON.parse(localStorage.getItem('tohk-user'));if(saved){document.getElementById('chipAvatar').textContent=saved.first.charAt(0).toUpperCase();document.getElementById('chipName').textContent=saved.name;document.getElementById('chipInfo').textContent=saved.age+' '+currentT.years;showScreen('screenChat');}}catch(e){}
+function send(){
+let v=document.getElementById('txt').value;
+if(!v) return;
+let d=document.createElement('div');
+d.className='msg me';
+d.innerHTML=v+'<small>Ubu ✓✓</small>';
+document.getElementById('chat').appendChild(d);
+document.getElementById('txt').value='';
+document.getElementById('chat').scrollTop=9999;
+}
 </script>
 </body>
-                                                                                 </html>
+</html>
